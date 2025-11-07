@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+h1.bold {
+    font-weight: bold;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+p, li {
+    font-weight: normal;
+    font-size: 1em;
+    line-height: 1.5em;
+}
+input[type=email], input[type=password], input[type=file] {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0 10px 0;
+    box-sizing: border-box;
+}
+button {
+    background-color: #007BFF;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0056b3;
+}
+.slider {
+    position: relative;
+    max-width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+.slides img {
+    width: 100%;
+    display: none;
+}
+.slides img.active {
+    display: block;
+}
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    margin-top: -22px;
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    background-color: rgba(0,0,0,0.5);
+    user-select: none;
+    border-radius: 0 3px 3px 0;
+    z-index: 10;
+}
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
+}
